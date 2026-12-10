@@ -42,4 +42,4 @@ Space-Marine-2-Trainer-Armor is a trainer for *Warhammer 40,000: Space Marine 2*
 If you encounter any issues or have suggestions, please open an issue on the project's GitHub page. Contributions are welcome-feel free to submit pull requests with improvements or new features.
 
 Enjoy a limitless battle experience in *Warhammer 40,000: Space Marine 2*!
-                                
+                                 
